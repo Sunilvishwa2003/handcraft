@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   verification: {
     other: {
       "business-profile-verification":
-        "pWJGx35QmCLopOdCDNfnYWkEr9DSCO0TkXYBkN8qbTk",
+        "GJaTjcruDZv2Y1GonNyZhj356emlH4Kf1JhasgX7e6Y",
     },
   },
   alternates: {
