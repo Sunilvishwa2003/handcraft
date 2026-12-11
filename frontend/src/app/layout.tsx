@@ -12,6 +12,12 @@ export const metadata: Metadata = {
   title: siteTitle,
   description: siteDescription,
   metadataBase: new URL(siteUrl),
+  verification: {
+    other: {
+      "business-profile-verification":
+        "pWJGx35QmCLop0dCDNfnYWkEr9DSC00TkXYBkN8qbTk",
+    },
+  },
   alternates: {
     canonical: new URL(siteUrl),
   },
